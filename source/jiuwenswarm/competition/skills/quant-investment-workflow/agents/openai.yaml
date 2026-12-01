@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quant Investment Workflow"
+  short_description: "Run PIT factors, rolling validation, and index backtests"
+  default_prompt: "Use $quant-investment-workflow. For research, run backtest mode with PIT factors, Alpha-ranked constrained portfolios, and the official 20-market-day open-to-close test. For a final submission, run live mode on the latest available date and return competition_portfolio.csv without requiring future prices."

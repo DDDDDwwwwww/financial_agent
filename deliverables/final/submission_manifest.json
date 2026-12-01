@@ -1,0 +1,9 @@
+{
+  "schema_version": "submission-manifest-v1",
+  "live_formation_date": "2026-07-02",
+  "portfolio_file": "submission/Portfolio.json",
+  "report_file": "report/quantitative_investment_report.md",
+  "resource_log_file": "resources/resource_log.json",
+  "historical_backtest_file": "evidence/historical_20d_backtest/backtest_metrics.json",
+  "portfolio_validation": "passed"
+}

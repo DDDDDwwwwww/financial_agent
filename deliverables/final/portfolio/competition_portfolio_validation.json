@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "checks": {
+    "nonempty_or_all_cash": true,
+    "codes_are_six_digits": true,
+    "codes_in_official_pool": true,
+    "codes_tradable_on_formation_date": true,
+    "unique_codes": true,
+    "finite_nonnegative_weights": true,
+    "stock_weight_not_above_one": true
+  },
+  "selected_stocks": 3,
+  "stock_weight": 0.36,
+  "cash_weight": 0.64,
+  "cash_representation": "all official codes are written as 0.0 for an all-cash decision; otherwise CASH is implicit",
+  "all_cash": false
+}

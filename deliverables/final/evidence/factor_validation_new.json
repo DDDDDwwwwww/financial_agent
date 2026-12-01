@@ -1,0 +1,369 @@
+{
+  "passed": true,
+  "validation_scope": "engineering_and_point_in_time_integrity_only",
+  "investment_predictive_power_evaluated": false,
+  "checks": {
+    "universe_exactly_49": true,
+    "universe_equals_trd_co": true,
+    "six_digit_codes": true,
+    "unique_formation_date_code": true,
+    "no_infinite_numeric_values": true,
+    "score_range_minus1_plus1": true,
+    "all_sector_group_weights_sum_to_one": true,
+    "all_enabled_group_factor_weights_sum_to_one": true,
+    "finance_forbidden_factors_not_applicable": true,
+    "empty_special_treatment_maps_to_zero": true,
+    "benchmark_not_silently_fallback": true,
+    "composite_available_for_all_stocks": true,
+    "alpha_available_for_all_stocks": true,
+    "alpha_confidence_range_zero_one": true,
+    "latest_stock_price_not_after_formation": true,
+    "tradability_partition_consistent": true,
+    "unexplained_price_gap_definition_consistent": true,
+    "untradable_stocks_are_ineligible": true,
+    "no_future_source_rows_used": true,
+    "no_future_capital_distribution_rows_used": true,
+    "financial_market_cap_unit_valid": true,
+    "adjusted_price_positive": true,
+    "max_total_return_adjusted_price_difference": 5.544179807540073e-07,
+    "return_adjusted_price_consistent_1e_5": true
+  },
+  "group_weight_checks": {
+    "金融": true,
+    "消费": true,
+    "新能源/电力": true,
+    "科技/AI/半导体": true,
+    "周期/资源": true,
+    "高端制造/基建": true
+  },
+  "factor_weight_checks": {
+    "金融": {
+      "valuation": true,
+      "profitability_quality": true,
+      "growth": true,
+      "shareholder_return": true,
+      "technical": true,
+      "sentiment": true,
+      "risk_liquidity": true
+    },
+    "消费": {
+      "valuation": true,
+      "profitability_quality": true,
+      "growth": true,
+      "shareholder_return": true,
+      "technical": true,
+      "sentiment": true,
+      "risk_liquidity": true
+    },
+    "新能源/电力": {
+      "valuation": true,
+      "profitability_quality": true,
+      "growth": true,
+      "shareholder_return": true,
+      "technical": true,
+      "sentiment": true,
+      "risk_liquidity": true
+    },
+    "科技/AI/半导体": {
+      "valuation": true,
+      "profitability_quality": true,
+      "growth": true,
+      "shareholder_return": true,
+      "technical": true,
+      "sentiment": true,
+      "risk_liquidity": true
+    },
+    "周期/资源": {
+      "valuation": true,
+      "profitability_quality": true,
+      "growth": true,
+      "shareholder_return": true,
+      "technical": true,
+      "sentiment": true,
+      "risk_liquidity": true
+    },
+    "高端制造/基建": {
+      "valuation": true,
+      "profitability_quality": true,
+      "growth": true,
+      "shareholder_return": true,
+      "technical": true,
+      "sentiment": true,
+      "risk_liquidity": true
+    }
+  },
+  "benchmark_validation": {
+    "unique_index_date": true,
+    "valid_ohlc": true,
+    "return_complete": true,
+    "max_return_close_difference": 4.996430894091408e-07,
+    "trading_date_overlap": 1.0
+  },
+  "source_as_of_audit": {
+    "formation_date": "2026-07-02",
+    "passed": true,
+    "tables": {
+      "STK_LISTEDCOINFOANL.csv": {
+        "control_column": "company_info_date",
+        "input_rows": 147,
+        "used_rows": 147,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 0,
+        "max_used_date": "2025-12-31",
+        "passed": true,
+        "rule": "company_info_date <= formation_date"
+      },
+      "IAR_Rept.csv": {
+        "control_column": "available_date",
+        "input_rows": 597,
+        "used_rows": 597,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 0,
+        "max_used_date": "2026-05-18",
+        "passed": true,
+        "rule": "available_date <= formation_date"
+      },
+      "TRD_Dalyr.csv": {
+        "control_column": "date",
+        "input_rows": 35582,
+        "used_rows": 35582,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 0,
+        "max_used_date": "2026-07-02",
+        "passed": true,
+        "rule": "date <= formation_date"
+      },
+      "TRD_Index.csv": {
+        "control_column": "date",
+        "input_rows": 10178,
+        "used_rows": 10178,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 0,
+        "max_used_date": "2026-07-02",
+        "passed": true,
+        "rule": "date <= formation_date"
+      },
+      "TRD_AdjustFactor.csv": {
+        "control_column": "date",
+        "input_rows": 193,
+        "used_rows": 193,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 0,
+        "max_used_date": "2026-06-29",
+        "passed": true,
+        "rule": "date <= formation_date"
+      },
+      "FI_T1.csv": {
+        "control_column": "available_date",
+        "input_rows": 549,
+        "used_rows": 549,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 0,
+        "max_used_date": "2026-05-18",
+        "passed": true,
+        "rule": "available_date <= formation_date"
+      },
+      "FI_T5.csv": {
+        "control_column": "available_date",
+        "input_rows": 549,
+        "used_rows": 549,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 0,
+        "max_used_date": "2026-05-18",
+        "passed": true,
+        "rule": "available_date <= formation_date"
+      },
+      "FI_T8.csv": {
+        "control_column": "available_date",
+        "input_rows": 549,
+        "used_rows": 549,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 0,
+        "max_used_date": "2026-05-18",
+        "passed": true,
+        "rule": "available_date <= formation_date"
+      },
+      "FI_T9.csv": {
+        "control_column": "available_date",
+        "input_rows": 549,
+        "used_rows": 549,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 0,
+        "max_used_date": "2026-05-18",
+        "passed": true,
+        "rule": "available_date <= formation_date"
+      },
+      "FI_T10.csv": {
+        "control_column": "available_date",
+        "input_rows": 549,
+        "used_rows": 549,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 0,
+        "max_used_date": "2026-05-18",
+        "passed": true,
+        "rule": "available_date <= formation_date"
+      },
+      "FI_T11.csv": {
+        "control_column": "available_date",
+        "input_rows": 527,
+        "used_rows": 527,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 0,
+        "max_used_date": "2026-05-18",
+        "passed": true,
+        "rule": "available_date <= formation_date"
+      },
+      "FS_Combas.csv": {
+        "control_column": "available_date",
+        "input_rows": 650,
+        "used_rows": 650,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 0,
+        "max_used_date": "2026-05-18",
+        "passed": true,
+        "rule": "available_date <= formation_date"
+      },
+      "FS_Comins.csv": {
+        "control_column": "available_date",
+        "input_rows": 650,
+        "used_rows": 650,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 0,
+        "max_used_date": "2026-05-18",
+        "passed": true,
+        "rule": "available_date <= formation_date"
+      },
+      "FS_Comscfd.csv": {
+        "control_column": "available_date",
+        "input_rows": 650,
+        "used_rows": 650,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 0,
+        "max_used_date": "2026-05-18",
+        "passed": true,
+        "rule": "available_date <= formation_date"
+      },
+      "AF_Forecast.csv": {
+        "control_column": "available_date",
+        "input_rows": 23531,
+        "used_rows": 23528,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 3,
+        "max_used_date": "2026-07-02",
+        "passed": true,
+        "rule": "available_date <= formation_date"
+      },
+      "AF_Bench.csv": {
+        "control_column": "available_date",
+        "input_rows": 23432,
+        "used_rows": 23429,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 3,
+        "max_used_date": "2026-07-02",
+        "passed": true,
+        "rule": "available_date <= formation_date"
+      },
+      "AF_TARGETVALUE.csv": {
+        "control_column": "available_date",
+        "input_rows": 2010,
+        "used_rows": 2010,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 0,
+        "max_used_date": "2026-06-24",
+        "passed": true,
+        "rule": "available_date <= formation_date"
+      },
+      "FIN_F_ForecFin.csv": {
+        "control_column": "available_date",
+        "input_rows": 124,
+        "used_rows": 110,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 14,
+        "max_used_date": "2026-04-30",
+        "passed": true,
+        "rule": "available_date <= formation_date"
+      },
+      "FIN_F_QuiTraFin.csv": {
+        "control_column": "available_date",
+        "input_rows": 50,
+        "used_rows": 49,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 1,
+        "max_used_date": "2026-03-23",
+        "passed": true,
+        "rule": "available_date <= formation_date"
+      },
+      "CD_Dividend.csv": {
+        "control_column": "available_date",
+        "input_rows": 320,
+        "used_rows": 319,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 1,
+        "max_used_date": "2026-05-06",
+        "passed": true,
+        "rule": "available_date <= formation_date"
+      },
+      "TRD_Cptl.csv": {
+        "control_column": "available_date",
+        "input_rows": 201,
+        "used_rows": 201,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 0,
+        "max_used_date": "2026-06-24",
+        "passed": true,
+        "rule": "available_date <= formation_date"
+      },
+      "LT_Dailyinfo.csv": {
+        "control_column": "date",
+        "input_rows": 22639,
+        "used_rows": 22639,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 0,
+        "max_used_date": "2026-06-30",
+        "passed": true,
+        "rule": "date <= formation_date"
+      },
+      "TSR_Stkstat.csv": {
+        "control_column": "available_date",
+        "input_rows": 6,
+        "used_rows": 6,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 0,
+        "max_used_date": "2026-02-26",
+        "passed": true,
+        "rule": "available_date <= formation_date"
+      },
+      "SPT_Trdchg.csv": {
+        "control_column": null,
+        "input_rows": 0,
+        "used_rows": 0,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 0,
+        "max_used_date": null,
+        "passed": true,
+        "rule": "non-temporal source"
+      },
+      "SPT_Company.csv": {
+        "control_column": null,
+        "input_rows": 0,
+        "used_rows": 0,
+        "future_rows_excluded": 0,
+        "undated_rows_excluded": 0,
+        "max_used_date": null,
+        "passed": true,
+        "rule": "non-temporal source"
+      }
+    },
+    "future_rows_excluded": 0,
+    "undated_rows_excluded": 22
+  },
+  "stock_count": 49,
+  "eligible_count": 49,
+  "coverage_status_counts": {
+    "available": 3224,
+    "not_applicable": 377,
+    "disabled_low_sector_coverage": 114,
+    "event_not_triggered": 106,
+    "true_missing": 99
+  }
+}

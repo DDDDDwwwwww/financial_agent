@@ -1,0 +1,243 @@
+{
+  "status": "completed",
+  "elapsed_seconds": 12.653017,
+  "stages": [
+    {
+      "name": "data_skill",
+      "status": "completed",
+      "rows": 35582,
+      "artifacts": [
+        "price_data.parquet",
+        "data_quality_report.json"
+      ],
+      "elapsed_seconds": 1.726874,
+      "cpu_seconds": 1.59375,
+      "resources": {
+        "before": {
+          "process_cpu_percent": 0.0,
+          "process_rss_mb": 86.613,
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "utilization_percent": 0.0,
+              "memory_used_mb": 0.0,
+              "memory_total_mb": 6144.0,
+              "scope": "host_gpu"
+            }
+          ]
+        },
+        "after": {
+          "process_cpu_percent": 86.4,
+          "process_rss_mb": 113.141,
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "utilization_percent": 0.0,
+              "memory_used_mb": 0.0,
+              "memory_total_mb": 6144.0,
+              "scope": "host_gpu"
+            }
+          ]
+        }
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "source": "deterministic_stage_no_model_call"
+      }
+    },
+    {
+      "name": "factor_skill",
+      "status": "completed",
+      "rows": 49,
+      "artifacts": [
+        "factor_scores_new.parquet",
+        "factor_summary_new.json",
+        "factor_lineage_new.json",
+        "factor_coverage_new.csv",
+        "factor_validation_new.json"
+      ],
+      "elapsed_seconds": 10.439079,
+      "cpu_seconds": 9.90625,
+      "resources": {
+        "before": {
+          "process_cpu_percent": 0.0,
+          "process_rss_mb": 113.938,
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "utilization_percent": 0.0,
+              "memory_used_mb": 0.0,
+              "memory_total_mb": 6144.0,
+              "scope": "host_gpu"
+            }
+          ]
+        },
+        "after": {
+          "process_cpu_percent": 90.5,
+          "process_rss_mb": 128.059,
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "utilization_percent": 0.0,
+              "memory_used_mb": 0.0,
+              "memory_total_mb": 6144.0,
+              "scope": "host_gpu"
+            }
+          ]
+        }
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "source": "deterministic_stage_no_model_call"
+      }
+    },
+    {
+      "name": "portfolio_skill",
+      "status": "completed",
+      "rows": 4,
+      "artifacts": [
+        "portfolio_result.csv",
+        "portfolio_explanation.json"
+      ],
+      "elapsed_seconds": 0.073471,
+      "cpu_seconds": 0.046875,
+      "resources": {
+        "before": {
+          "process_cpu_percent": 0.0,
+          "process_rss_mb": 128.098,
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "utilization_percent": 0.0,
+              "memory_used_mb": 0.0,
+              "memory_total_mb": 6144.0,
+              "scope": "host_gpu"
+            }
+          ]
+        },
+        "after": {
+          "process_cpu_percent": 82.4,
+          "process_rss_mb": 128.398,
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "utilization_percent": 0.0,
+              "memory_used_mb": 0.0,
+              "memory_total_mb": 6144.0,
+              "scope": "host_gpu"
+            }
+          ]
+        }
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "source": "deterministic_stage_no_model_call"
+      }
+    },
+    {
+      "name": "competition_output",
+      "status": "completed",
+      "rows": 3,
+      "artifacts": [
+        "competition_portfolio.csv",
+        "Portfolio.json",
+        "competition_portfolio_validation.json"
+      ],
+      "elapsed_seconds": 0.05141,
+      "cpu_seconds": 0.0,
+      "resources": {
+        "before": {
+          "process_cpu_percent": 0.0,
+          "process_rss_mb": 128.445,
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "utilization_percent": 0.0,
+              "memory_used_mb": 0.0,
+              "memory_total_mb": 6144.0,
+              "scope": "host_gpu"
+            }
+          ]
+        },
+        "after": {
+          "process_cpu_percent": 0.0,
+          "process_rss_mb": 128.445,
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "utilization_percent": 0.0,
+              "memory_used_mb": 0.0,
+              "memory_total_mb": 6144.0,
+              "scope": "host_gpu"
+            }
+          ]
+        }
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "source": "deterministic_stage_no_model_call"
+      }
+    },
+    {
+      "name": "report",
+      "status": "completed",
+      "artifacts": [
+        "competition_report.md"
+      ],
+      "elapsed_seconds": 0.047362,
+      "cpu_seconds": 0.0,
+      "resources": {
+        "before": {
+          "process_cpu_percent": 0.0,
+          "process_rss_mb": 128.445,
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "utilization_percent": 0.0,
+              "memory_used_mb": 0.0,
+              "memory_total_mb": 6144.0,
+              "scope": "host_gpu"
+            }
+          ]
+        },
+        "after": {
+          "process_cpu_percent": 0.0,
+          "process_rss_mb": 128.445,
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "utilization_percent": 0.0,
+              "memory_used_mb": 0.0,
+              "memory_total_mb": 6144.0,
+              "scope": "host_gpu"
+            }
+          ]
+        }
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "source": "deterministic_stage_no_model_call"
+      }
+    }
+  ]
+}

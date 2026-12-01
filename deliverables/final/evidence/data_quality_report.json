@@ -1,0 +1,67 @@
+{
+  "source": "C:\\Users\\赵泊充\\Desktop\\jiuwenswarm-agent\\submission-rebuild\\伯克希尔哈撒韦\\data\\competition-data\\data_only_related_Co\\TRD_Dalyr.csv",
+  "source_role": "factor_and_backtest_price_truth",
+  "source_rows": 35582,
+  "output_rows": 35582,
+  "date_min": "2023-07-03",
+  "date_max": "2026-07-02",
+  "official_pool_size": 49,
+  "covered_stocks": 49,
+  "missing_official_codes": [],
+  "excluded_non_pool_rows": 0,
+  "duplicate_rows_removed": 0,
+  "invalid_date_rows_removed": 0,
+  "invalid_market_rows_removed": 0,
+  "missing_values": {
+    "adj_close": 0,
+    "amount": 0,
+    "change_ratio": 0,
+    "close": 0,
+    "code": 0,
+    "date": 0,
+    "high": 0,
+    "limit_down": 0,
+    "limit_up": 0,
+    "low": 0,
+    "market_type": 0,
+    "name": 0,
+    "open": 0,
+    "pre_close": 0,
+    "return": 0,
+    "sector": 0,
+    "trade_status": 0,
+    "volume": 0
+  },
+  "checks": {
+    "unique_code_date": true,
+    "valid_ohlc": true,
+    "nonnegative_activity": true,
+    "full_official_pool": true
+  },
+  "normalized_input_audit": {
+    "source": "C:\\Users\\赵泊充\\Desktop\\jiuwenswarm-agent\\submission-rebuild\\伯克希尔哈撒韦\\data\\competition-data\\stock_daily.csv",
+    "source_sha256": "9d74078f4bdaf7e2d004939567ce603743838ac587aee6086c490015b1a97554",
+    "output_rows": 34855,
+    "covered_stocks": 48,
+    "missing_official_codes": [
+      "600183"
+    ],
+    "excluded_non_pool_rows": 727,
+    "note": "Audited for interface compatibility. Factor and backtest prices use TRD_Dalyr.csv as the shared source of truth."
+  },
+  "price_source_consistency": {
+    "passed": true,
+    "rule": "every normalized input code-date must exist in TRD_Dalyr.csv and open/high/low/close/volume/amount must match",
+    "normalized_rows": 34855,
+    "matched_rows": 34855,
+    "missing_code_date_rows": 0,
+    "field_mismatch_counts": {
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "close": 0,
+      "volume": 0,
+      "amount": 0
+    }
+  }
+}

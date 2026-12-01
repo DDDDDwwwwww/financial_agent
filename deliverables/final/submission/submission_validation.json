@@ -1,0 +1,19 @@
+{
+  "schema": "official-sample-compatible-v2",
+  "portfolio_file": "Portfolio.json",
+  "individual_report_dir": "个股投资研报",
+  "official_pool_size": 49,
+  "individual_reports_generated": 49,
+  "individual_reports_cover_official_pool": true,
+  "selected_stocks": 3,
+  "stock_weight": 0.36,
+  "cash_weight": 0.64,
+  "all_cash": false,
+  "all_cash_json_contains_every_official_code": true,
+  "portfolio_matches_summary": true,
+  "decision_source": "factor_scores_new.parquet + portfolio_result.csv",
+  "portfolio_matches_live_detail": true,
+  "portfolio_matches_final_summary": true,
+  "historical_backtest_attached": true,
+  "historical_backtest_path": "evidence/historical_20d_backtest/backtest_metrics.json"
+}

@@ -1,0 +1,210 @@
+{
+  "schema_version": "final-summary-v1",
+  "mode": "live",
+  "formation_date": "2026-07-02",
+  "data": {
+    "date_min": "2023-07-03",
+    "date_max": "2026-07-02",
+    "official_pool_size": 49,
+    "covered_stocks": 49,
+    "output_rows": 35582
+  },
+  "factor": {
+    "factor_version": "pit_sector_20d_v4",
+    "selection_score": "alpha_score_20d",
+    "stock_count": 49,
+    "sector_count": 6,
+    "sector_counts": {
+      "周期/资源": 8,
+      "新能源/电力": 8,
+      "消费": 9,
+      "科技/AI/半导体": 11,
+      "金融": 8,
+      "高端制造/基建": 5
+    },
+    "available_factor_count": 80,
+    "unavailable_groups": [],
+    "engineering_validation_passed": true
+  },
+  "market_context": {
+    "benchmark_return": -0.029579,
+    "benchmark_momentum_20": -0.025616094892513597,
+    "benchmark_momentum_60": 0.07443366851875255,
+    "benchmark_volatility_20": 0.269978354871886,
+    "benchmark_drawdown_120": 0.077795628246068,
+    "market_regime": "risk_on"
+  },
+  "portfolio": {
+    "weight_method": "risk_adjusted",
+    "constraints": {
+      "top_n": 4,
+      "max_weight": 0.12,
+      "max_sector_weight": 0.24,
+      "requested_gross_exposure": 1.0,
+      "effective_gross_exposure": 1.0,
+      "max_sector_names": 2,
+      "min_alpha_confidence": 0.65,
+      "risk_control_floor": -0.55
+    },
+    "selected_stocks": 3,
+    "stock_weight": 0.36,
+    "cash_weight": 0.64,
+    "sector_weights": {
+      "新能源/电力": 0.12,
+      "科技/AI/半导体": 0.24
+    },
+    "holdings": [
+      {
+        "code": "603986",
+        "name": "兆易创新",
+        "sector": "科技/AI/半导体",
+        "weight": 0.12,
+        "alpha_score_20d": 0.5771933283201023,
+        "alpha_rank_20d": 1,
+        "composite_score": 0.4497518665293595,
+        "risk_control_score": -0.1018994791666667,
+        "volatility_60": 0.8111558013879516,
+        "reasons": [
+          "20日 Alpha 排名第 1，Alpha 得分为 0.577。",
+          "综合因子排名第 3，提供跨因子维度的辅助确认。",
+          "风险控制得分 -0.102 偏弱，仓位需结合波动和组合约束审慎控制。",
+          "60日年化波动率约 81.12%，在本次入选组合中属于较高风险水平。"
+        ]
+      },
+      {
+        "code": "300308",
+        "name": "中际旭创",
+        "sector": "科技/AI/半导体",
+        "weight": 0.12,
+        "alpha_score_20d": 0.5559555050890896,
+        "alpha_rank_20d": 2,
+        "composite_score": 0.5366802605477253,
+        "risk_control_score": 0.3730916666666666,
+        "volatility_60": 0.6210918710777014,
+        "reasons": [
+          "20日 Alpha 排名第 2，Alpha 得分为 0.556。",
+          "综合因子排名第 1，提供跨因子维度的辅助确认。",
+          "风险控制得分 0.373，在入选标的中表现相对稳健。",
+          "60日年化波动率约 62.11%，在本次入选组合中属于中低风险水平。"
+        ]
+      },
+      {
+        "code": "300750",
+        "name": "宁德时代",
+        "sector": "新能源/电力",
+        "weight": 0.12,
+        "alpha_score_20d": 0.5069090585986242,
+        "alpha_rank_20d": 3,
+        "composite_score": 0.4819231170289235,
+        "risk_control_score": 0.3036739926739926,
+        "volatility_60": 0.4045165440503021,
+        "reasons": [
+          "20日 Alpha 排名第 3，Alpha 得分为 0.507。",
+          "综合因子排名第 2，提供跨因子维度的辅助确认。",
+          "风险控制得分 0.304，在入选标的中表现相对稳健。",
+          "60日年化波动率约 40.45%，在本次入选组合中属于较低风险水平。"
+        ]
+      }
+    ]
+  },
+  "backtest": {
+    "type": "historical_out_of_sample_validation",
+    "strategy_formation_date": "2026-06-03",
+    "metrics": {
+      "formation_date": "2026-06-03",
+      "test_start": "2026-06-04",
+      "test_end": "2026-07-02",
+      "test_days": 20,
+      "price_rule": "evaluation_first_day_actual_open_to_evaluation_last_day_regular_close",
+      "rebalancing": "none_after_entry",
+      "benchmark_code": "000300",
+      "benchmark_source": "TRD_Index.index_open_to_index_close",
+      "benchmark_coverage": 1.0,
+      "portfolio": {
+        "total_return": 0.020621698925368692,
+        "annualized_return": 0.29329157190455524,
+        "annualized_volatility": 0.23030798596481955,
+        "max_drawdown": 0.04556011015002759,
+        "sharpe_proxy": 1.2734754753548003
+      },
+      "benchmark": {
+        "total_return": -0.01736052972689539,
+        "annualized_return": -0.19801364465385385,
+        "annualized_volatility": 0.26928999920146307,
+        "max_drawdown": 0.048889075111400726,
+        "sharpe_proxy": -0.7353174839059453
+      },
+      "holding_period_attribution": [
+        {
+          "code": "603986",
+          "name": "兆易创新",
+          "weight": 0.12,
+          "entry_open": 487.05,
+          "exit_close": 694.81,
+          "security_return": 0.4265681141566573,
+          "portfolio_contribution": 0.051188173698798876
+        },
+        {
+          "code": "300750",
+          "name": "宁德时代",
+          "weight": 0.12,
+          "entry_open": 426.42,
+          "exit_close": 382.35,
+          "security_return": -0.1033488110313775,
+          "portfolio_contribution": -0.0124018573237653
+        },
+        {
+          "code": "300308",
+          "name": "中际旭创",
+          "weight": 0.12,
+          "entry_open": 1250.0,
+          "exit_close": 1143.0,
+          "security_return": -0.08560000000000001,
+          "portfolio_contribution": -0.010272000000000002
+        },
+        {
+          "code": "601998",
+          "name": "中信银行",
+          "weight": 0.12,
+          "entry_open": 7.45,
+          "exit_close": 6.96,
+          "security_return": -0.06577181208053695,
+          "portfolio_contribution": -0.007892617449664434
+        }
+      ]
+    },
+    "note": "This evidence is a historical 20-trading-day validation. It is not used to select or reweight the live portfolio."
+  },
+  "rolling_validation": {
+    "available": false,
+    "formation_period_count": null,
+    "observation_count": null,
+    "investment_evidence_status": null,
+    "investment_evidence_passed": null,
+    "alpha_rank_ic_mean": null,
+    "alpha_positive_rank_ic_ratio": null,
+    "alpha_top_bottom_return_mean": null,
+    "alpha_statistically_positive_95": null
+  },
+  "resources": {
+    "elapsed_seconds": 12.653017,
+    "tokens": {
+      "input": null,
+      "output": null,
+      "total": null,
+      "source": "jiuwenswarm_request_usage_not_provided",
+      "status": "not_provided"
+    },
+    "peaks": {
+      "process_cpu_percent": 102.4,
+      "process_rss_mb": 181.477,
+      "gpu_utilization_percent": 0.0,
+      "gpu_memory_used_mb": 0.0
+    }
+  },
+  "artifact_provenance": {
+    "live_decision_source": "reproduction-output/live/final",
+    "historical_backtest_source": "reproduction-output/backtest/final",
+    "portfolio_recalculated_by_finalizer": false
+  }
+}

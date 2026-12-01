@@ -1,0 +1,1639 @@
+{
+  "canonical_fields": {
+    "code": [
+      {
+        "source_table": "TRD_Co.csv",
+        "source_field": "Stkcd"
+      },
+      {
+        "source_table": "STK_LISTEDCOINFOANL.csv",
+        "source_field": "Symbol"
+      },
+      {
+        "source_table": "IAR_Rept.csv",
+        "source_field": "Stkcd"
+      },
+      {
+        "source_table": "TRD_Dalyr.csv",
+        "source_field": "Stkcd"
+      },
+      {
+        "source_table": "TRD_AdjustFactor.csv",
+        "source_field": "Symbol"
+      },
+      {
+        "source_table": "FI_T1.csv",
+        "source_field": "Stkcd"
+      },
+      {
+        "source_table": "FI_T5.csv",
+        "source_field": "Stkcd"
+      },
+      {
+        "source_table": "FI_T8.csv",
+        "source_field": "Stkcd"
+      },
+      {
+        "source_table": "FI_T9.csv",
+        "source_field": "Stkcd"
+      },
+      {
+        "source_table": "FI_T10.csv",
+        "source_field": "Stkcd"
+      },
+      {
+        "source_table": "FI_T11.csv",
+        "source_field": "Stkcd"
+      },
+      {
+        "source_table": "FS_Combas.csv",
+        "source_field": "Stkcd"
+      },
+      {
+        "source_table": "FS_Comins.csv",
+        "source_field": "Stkcd"
+      },
+      {
+        "source_table": "FS_Comscfd.csv",
+        "source_field": "Stkcd"
+      },
+      {
+        "source_table": "AF_Forecast.csv",
+        "source_field": "Stkcd"
+      },
+      {
+        "source_table": "AF_Bench.csv",
+        "source_field": "Stkcd"
+      },
+      {
+        "source_table": "AF_TARGETVALUE.csv",
+        "source_field": "Stkcd"
+      },
+      {
+        "source_table": "FIN_F_ForecFin.csv",
+        "source_field": "StockCode"
+      },
+      {
+        "source_table": "FIN_F_QuiTraFin.csv",
+        "source_field": "StockCode"
+      },
+      {
+        "source_table": "CD_Dividend.csv",
+        "source_field": "Stkcd"
+      },
+      {
+        "source_table": "TRD_Cptl.csv",
+        "source_field": "Stkcd"
+      },
+      {
+        "source_table": "LT_Dailyinfo.csv",
+        "source_field": "Stkcd"
+      },
+      {
+        "source_table": "TSR_Stkstat.csv",
+        "source_field": "Stkcd"
+      },
+      {
+        "source_table": "SPT_Trdchg.csv",
+        "source_field": "Stkcd"
+      },
+      {
+        "source_table": "SPT_Company.csv",
+        "source_field": "Stkcd"
+      }
+    ],
+    "name": [
+      {
+        "source_table": "TRD_Co.csv",
+        "source_field": "Stknme"
+      },
+      {
+        "source_table": "STK_LISTEDCOINFOANL.csv",
+        "source_field": "ShortName"
+      }
+    ],
+    "listing_date": [
+      {
+        "source_table": "TRD_Co.csv",
+        "source_field": "Listdt"
+      },
+      {
+        "source_table": "STK_LISTEDCOINFOANL.csv",
+        "source_field": "LISTINGDATE"
+      },
+      {
+        "source_table": "SPT_Company.csv",
+        "source_field": "Listdt"
+      }
+    ],
+    "company_name": [
+      {
+        "source_table": "TRD_Co.csv",
+        "source_field": "Conme"
+      }
+    ],
+    "industry_code": [
+      {
+        "source_table": "TRD_Co.csv",
+        "source_field": "Indcd"
+      }
+    ],
+    "industry_name": [
+      {
+        "source_table": "TRD_Co.csv",
+        "source_field": "Indnme"
+      }
+    ],
+    "legacy_industry_code": [
+      {
+        "source_table": "TRD_Co.csv",
+        "source_field": "Nindcd"
+      }
+    ],
+    "legacy_industry_name": [
+      {
+        "source_table": "TRD_Co.csv",
+        "source_field": "Nindnme"
+      }
+    ],
+    "detailed_industry_code": [
+      {
+        "source_table": "TRD_Co.csv",
+        "source_field": "Nnindcd"
+      },
+      {
+        "source_table": "STK_LISTEDCOINFOANL.csv",
+        "source_field": "IndustryCodeD"
+      }
+    ],
+    "detailed_industry_name": [
+      {
+        "source_table": "TRD_Co.csv",
+        "source_field": "Nnindnme"
+      },
+      {
+        "source_table": "STK_LISTEDCOINFOANL.csv",
+        "source_field": "IndustryNameD"
+      }
+    ],
+    "citic_industry_code": [
+      {
+        "source_table": "TRD_Co.csv",
+        "source_field": "IndcdZX"
+      }
+    ],
+    "citic_industry_name": [
+      {
+        "source_table": "TRD_Co.csv",
+        "source_field": "IndnmeZX"
+      }
+    ],
+    "province": [
+      {
+        "source_table": "TRD_Co.csv",
+        "source_field": "PROVINCE"
+      }
+    ],
+    "city": [
+      {
+        "source_table": "TRD_Co.csv",
+        "source_field": "CITY"
+      }
+    ],
+    "company_info_date": [
+      {
+        "source_table": "STK_LISTEDCOINFOANL.csv",
+        "source_field": "EndDate"
+      }
+    ],
+    "main_business": [
+      {
+        "source_table": "STK_LISTEDCOINFOANL.csv",
+        "source_field": "MAINBUSSINESS"
+      }
+    ],
+    "listing_state": [
+      {
+        "source_table": "STK_LISTEDCOINFOANL.csv",
+        "source_field": "LISTINGSTATE"
+      }
+    ],
+    "report_period_type": [
+      {
+        "source_table": "IAR_Rept.csv",
+        "source_field": "Reptyp"
+      }
+    ],
+    "period_end": [
+      {
+        "source_table": "IAR_Rept.csv",
+        "source_field": "Accper"
+      },
+      {
+        "source_table": "FI_T1.csv",
+        "source_field": "Accper"
+      },
+      {
+        "source_table": "FI_T5.csv",
+        "source_field": "Accper"
+      },
+      {
+        "source_table": "FI_T8.csv",
+        "source_field": "Accper"
+      },
+      {
+        "source_table": "FI_T9.csv",
+        "source_field": "Accper"
+      },
+      {
+        "source_table": "FI_T10.csv",
+        "source_field": "Accper"
+      },
+      {
+        "source_table": "FI_T11.csv",
+        "source_field": "Accper"
+      },
+      {
+        "source_table": "FS_Combas.csv",
+        "source_field": "Accper"
+      },
+      {
+        "source_table": "FS_Comins.csv",
+        "source_field": "Accper"
+      },
+      {
+        "source_table": "FS_Comscfd.csv",
+        "source_field": "Accper"
+      },
+      {
+        "source_table": "FIN_F_ForecFin.csv",
+        "source_field": "AccPeriod"
+      },
+      {
+        "source_table": "FIN_F_QuiTraFin.csv",
+        "source_field": "AccPeriod"
+      }
+    ],
+    "source_available_date": [
+      {
+        "source_table": "IAR_Rept.csv",
+        "source_field": "Annodt"
+      },
+      {
+        "source_table": "AF_Forecast.csv",
+        "source_field": "DeclareDate"
+      },
+      {
+        "source_table": "AF_Bench.csv",
+        "source_field": "DeclareDate"
+      },
+      {
+        "source_table": "AF_TARGETVALUE.csv",
+        "source_field": "DeclareDate"
+      },
+      {
+        "source_table": "FIN_F_ForecFin.csv",
+        "source_field": "PubliDate"
+      },
+      {
+        "source_table": "FIN_F_QuiTraFin.csv",
+        "source_field": "PubliDate"
+      },
+      {
+        "source_table": "CD_Dividend.csv",
+        "source_field": "Ppdadt"
+      },
+      {
+        "source_table": "TRD_Cptl.csv",
+        "source_field": "Annodt"
+      },
+      {
+        "source_table": "TSR_Stkstat.csv",
+        "source_field": "Annctime"
+      },
+      {
+        "source_table": "SPT_Trdchg.csv",
+        "source_field": "Annoudt"
+      },
+      {
+        "source_table": "SPT_Company.csv",
+        "source_field": "Statdt"
+      }
+    ],
+    "date": [
+      {
+        "source_table": "TRD_Dalyr.csv",
+        "source_field": "Trddt"
+      },
+      {
+        "source_table": "TRD_Index.csv",
+        "source_field": "Trddt"
+      },
+      {
+        "source_table": "TRD_AdjustFactor.csv",
+        "source_field": "TradingDate"
+      },
+      {
+        "source_table": "LT_Dailyinfo.csv",
+        "source_field": "Trddt"
+      }
+    ],
+    "open_price": [
+      {
+        "source_table": "TRD_Dalyr.csv",
+        "source_field": "Opnprc"
+      }
+    ],
+    "high_price": [
+      {
+        "source_table": "TRD_Dalyr.csv",
+        "source_field": "Hiprc"
+      }
+    ],
+    "low_price": [
+      {
+        "source_table": "TRD_Dalyr.csv",
+        "source_field": "Loprc"
+      }
+    ],
+    "close_price": [
+      {
+        "source_table": "TRD_Dalyr.csv",
+        "source_field": "Clsprc"
+      }
+    ],
+    "daily_volume": [
+      {
+        "source_table": "TRD_Dalyr.csv",
+        "source_field": "Dnshrtrd"
+      }
+    ],
+    "daily_amount": [
+      {
+        "source_table": "TRD_Dalyr.csv",
+        "source_field": "Dnvaltrd"
+      }
+    ],
+    "float_market_value": [
+      {
+        "source_table": "TRD_Dalyr.csv",
+        "source_field": "Dsmvosd"
+      }
+    ],
+    "total_market_value": [
+      {
+        "source_table": "TRD_Dalyr.csv",
+        "source_field": "Dsmvtll"
+      }
+    ],
+    "daily_total_return": [
+      {
+        "source_table": "TRD_Dalyr.csv",
+        "source_field": "Dretwd"
+      }
+    ],
+    "daily_price_return": [
+      {
+        "source_table": "TRD_Dalyr.csv",
+        "source_field": "Dretnd"
+      }
+    ],
+    "adjusted_close_total_return": [
+      {
+        "source_table": "TRD_Dalyr.csv",
+        "source_field": "Adjprcwd"
+      }
+    ],
+    "adjusted_close_price_return": [
+      {
+        "source_table": "TRD_Dalyr.csv",
+        "source_field": "Adjprcnd"
+      }
+    ],
+    "market_type": [
+      {
+        "source_table": "TRD_Dalyr.csv",
+        "source_field": "Markettype"
+      },
+      {
+        "source_table": "TRD_Cptl.csv",
+        "source_field": "Markettype"
+      }
+    ],
+    "trade_status": [
+      {
+        "source_table": "TRD_Dalyr.csv",
+        "source_field": "Trdsta"
+      }
+    ],
+    "previous_close": [
+      {
+        "source_table": "TRD_Dalyr.csv",
+        "source_field": "PreClosePrice"
+      }
+    ],
+    "close_change_ratio": [
+      {
+        "source_table": "TRD_Dalyr.csv",
+        "source_field": "ChangeRatio"
+      }
+    ],
+    "limit_down_price": [
+      {
+        "source_table": "TRD_Dalyr.csv",
+        "source_field": "LimitDown"
+      }
+    ],
+    "limit_up_price": [
+      {
+        "source_table": "TRD_Dalyr.csv",
+        "source_field": "LimitUp"
+      }
+    ],
+    "index_code": [
+      {
+        "source_table": "TRD_Index.csv",
+        "source_field": "Indexcd"
+      }
+    ],
+    "index_open": [
+      {
+        "source_table": "TRD_Index.csv",
+        "source_field": "Opnindex"
+      }
+    ],
+    "index_high": [
+      {
+        "source_table": "TRD_Index.csv",
+        "source_field": "Hiindex"
+      }
+    ],
+    "index_low": [
+      {
+        "source_table": "TRD_Index.csv",
+        "source_field": "Loindex"
+      }
+    ],
+    "index_close": [
+      {
+        "source_table": "TRD_Index.csv",
+        "source_field": "Clsindex"
+      }
+    ],
+    "index_return": [
+      {
+        "source_table": "TRD_Index.csv",
+        "source_field": "Retindex"
+      }
+    ],
+    "forward_adjust_factor": [
+      {
+        "source_table": "TRD_AdjustFactor.csv",
+        "source_field": "FwardFactor"
+      }
+    ],
+    "backward_adjust_factor": [
+      {
+        "source_table": "TRD_AdjustFactor.csv",
+        "source_field": "BwardFactor"
+      }
+    ],
+    "cumulative_forward_adjust_factor": [
+      {
+        "source_table": "TRD_AdjustFactor.csv",
+        "source_field": "CumulateFwardFactor"
+      }
+    ],
+    "cumulative_backward_adjust_factor": [
+      {
+        "source_table": "TRD_AdjustFactor.csv",
+        "source_field": "CumulateBwardFactor"
+      }
+    ],
+    "statement_type": [
+      {
+        "source_table": "FI_T1.csv",
+        "source_field": "Typrep"
+      },
+      {
+        "source_table": "FI_T5.csv",
+        "source_field": "Typrep"
+      },
+      {
+        "source_table": "FI_T8.csv",
+        "source_field": "Typrep"
+      },
+      {
+        "source_table": "FI_T9.csv",
+        "source_field": "Typrep"
+      },
+      {
+        "source_table": "FI_T11.csv",
+        "source_field": "Typrep"
+      },
+      {
+        "source_table": "FS_Combas.csv",
+        "source_field": "Typrep"
+      },
+      {
+        "source_table": "FS_Comins.csv",
+        "source_field": "Typrep"
+      },
+      {
+        "source_table": "FS_Comscfd.csv",
+        "source_field": "Typrep"
+      }
+    ],
+    "financial_source": [
+      {
+        "source_table": "FI_T1.csv",
+        "source_field": "Source"
+      },
+      {
+        "source_table": "FI_T5.csv",
+        "source_field": "Source"
+      },
+      {
+        "source_table": "FI_T8.csv",
+        "source_field": "Source"
+      },
+      {
+        "source_table": "FI_T9.csv",
+        "source_field": "Source"
+      },
+      {
+        "source_table": "FI_T10.csv",
+        "source_field": "Source"
+      },
+      {
+        "source_table": "FI_T11.csv",
+        "source_field": "Source"
+      }
+    ],
+    "ocf_to_current_liability": [
+      {
+        "source_table": "FI_T1.csv",
+        "source_field": "F010801B"
+      }
+    ],
+    "cash_interest_coverage": [
+      {
+        "source_table": "FI_T1.csv",
+        "source_field": "F010901B"
+      }
+    ],
+    "asset_liability_ratio": [
+      {
+        "source_table": "FI_T1.csv",
+        "source_field": "F011201A"
+      }
+    ],
+    "ocf_to_total_liability": [
+      {
+        "source_table": "FI_T1.csv",
+        "source_field": "F012301B"
+      }
+    ],
+    "roa": [
+      {
+        "source_table": "FI_T5.csv",
+        "source_field": "F050201B"
+      }
+    ],
+    "roe_end_equity": [
+      {
+        "source_table": "FI_T5.csv",
+        "source_field": "F050501B"
+      }
+    ],
+    "roe_average_equity": [
+      {
+        "source_table": "FI_T5.csv",
+        "source_field": "F050502B"
+      }
+    ],
+    "roic": [
+      {
+        "source_table": "FI_T5.csv",
+        "source_field": "F051201B"
+      }
+    ],
+    "gross_margin_ttm": [
+      {
+        "source_table": "FI_T5.csv",
+        "source_field": "F053301C"
+      }
+    ],
+    "operating_margin_ttm": [
+      {
+        "source_table": "FI_T5.csv",
+        "source_field": "F051401C"
+      }
+    ],
+    "net_margin_ttm": [
+      {
+        "source_table": "FI_T5.csv",
+        "source_field": "F051501C"
+      }
+    ],
+    "cash_to_profit_ttm": [
+      {
+        "source_table": "FI_T5.csv",
+        "source_field": "F052901C"
+      }
+    ],
+    "roe_growth_yoy": [
+      {
+        "source_table": "FI_T8.csv",
+        "source_field": "F080702B"
+      }
+    ],
+    "eps_growth_qoq": [
+      {
+        "source_table": "FI_T8.csv",
+        "source_field": "F080801B"
+      }
+    ],
+    "net_profit_growth_yoy_positive_base": [
+      {
+        "source_table": "FI_T8.csv",
+        "source_field": "F081002B"
+      }
+    ],
+    "revenue_growth_yoy_positive_base": [
+      {
+        "source_table": "FI_T8.csv",
+        "source_field": "F081602C"
+      }
+    ],
+    "net_profit_growth_yoy_abs_base": [
+      {
+        "source_table": "FI_T8.csv",
+        "source_field": "F081003B"
+      }
+    ],
+    "revenue_growth_yoy_abs_base": [
+      {
+        "source_table": "FI_T8.csv",
+        "source_field": "F081603B"
+      }
+    ],
+    "asset_growth_yoy_abs_base": [
+      {
+        "source_table": "FI_T8.csv",
+        "source_field": "F080603A"
+      }
+    ],
+    "eps_ttm_report_capital": [
+      {
+        "source_table": "FI_T9.csv",
+        "source_field": "F090101C"
+      }
+    ],
+    "parent_eps_ttm_latest_capital": [
+      {
+        "source_table": "FI_T9.csv",
+        "source_field": "F090302C"
+      }
+    ],
+    "total_revenue_per_share_ttm": [
+      {
+        "source_table": "FI_T9.csv",
+        "source_field": "F090501C"
+      }
+    ],
+    "ocf_per_share_ttm_report_capital": [
+      {
+        "source_table": "FI_T9.csv",
+        "source_field": "F091801C"
+      }
+    ],
+    "ocf_per_share_ttm_latest_capital": [
+      {
+        "source_table": "FI_T9.csv",
+        "source_field": "F091802C"
+      }
+    ],
+    "pe_ttm_report_date": [
+      {
+        "source_table": "FI_T10.csv",
+        "source_field": "F100103C"
+      }
+    ],
+    "ps_ttm_report_date": [
+      {
+        "source_table": "FI_T10.csv",
+        "source_field": "F100203C"
+      }
+    ],
+    "pb_total_equity_report_date": [
+      {
+        "source_table": "FI_T10.csv",
+        "source_field": "F100401A"
+      }
+    ],
+    "pb_parent_equity_report_date": [
+      {
+        "source_table": "FI_T10.csv",
+        "source_field": "F100701A"
+      }
+    ],
+    "enterprise_market_value_report_date": [
+      {
+        "source_table": "FI_T10.csv",
+        "source_field": "F100801A"
+      }
+    ],
+    "tobin_q_report_date": [
+      {
+        "source_table": "FI_T10.csv",
+        "source_field": "F100901A"
+      }
+    ],
+    "cash_dividend_per_share_pre_tax": [
+      {
+        "source_table": "FI_T11.csv",
+        "source_field": "F110101B"
+      }
+    ],
+    "dividend_payout_ratio": [
+      {
+        "source_table": "FI_T11.csv",
+        "source_field": "F110301B"
+      }
+    ],
+    "dividend_per_share_growth": [
+      {
+        "source_table": "FI_T11.csv",
+        "source_field": "F110501B"
+      }
+    ],
+    "cash_dividend_coverage": [
+      {
+        "source_table": "FI_T11.csv",
+        "source_field": "F110601B"
+      }
+    ],
+    "total_assets": [
+      {
+        "source_table": "FS_Combas.csv",
+        "source_field": "A001000000"
+      }
+    ],
+    "paid_in_capital": [
+      {
+        "source_table": "FS_Combas.csv",
+        "source_field": "A003101000"
+      }
+    ],
+    "parent_equity": [
+      {
+        "source_table": "FS_Combas.csv",
+        "source_field": "A003100000"
+      }
+    ],
+    "total_equity": [
+      {
+        "source_table": "FS_Combas.csv",
+        "source_field": "A003000000"
+      }
+    ],
+    "liability_and_equity_total": [
+      {
+        "source_table": "FS_Combas.csv",
+        "source_field": "A004000000"
+      }
+    ],
+    "total_operating_revenue": [
+      {
+        "source_table": "FS_Comins.csv",
+        "source_field": "B001100000"
+      }
+    ],
+    "operating_revenue": [
+      {
+        "source_table": "FS_Comins.csv",
+        "source_field": "B001101000"
+      }
+    ],
+    "operating_cost": [
+      {
+        "source_table": "FS_Comins.csv",
+        "source_field": "B001201000"
+      }
+    ],
+    "operating_profit": [
+      {
+        "source_table": "FS_Comins.csv",
+        "source_field": "B001300000"
+      }
+    ],
+    "net_profit": [
+      {
+        "source_table": "FS_Comins.csv",
+        "source_field": "B002000000"
+      }
+    ],
+    "parent_net_profit": [
+      {
+        "source_table": "FS_Comins.csv",
+        "source_field": "B002000101"
+      }
+    ],
+    "operating_cash_inflow": [
+      {
+        "source_table": "FS_Comscfd.csv",
+        "source_field": "C001100000"
+      }
+    ],
+    "operating_cash_outflow": [
+      {
+        "source_table": "FS_Comscfd.csv",
+        "source_field": "C001200000"
+      }
+    ],
+    "operating_cash_flow": [
+      {
+        "source_table": "FS_Comscfd.csv",
+        "source_field": "C001000000"
+      }
+    ],
+    "report_date": [
+      {
+        "source_table": "AF_Forecast.csv",
+        "source_field": "Rptdt"
+      },
+      {
+        "source_table": "AF_Bench.csv",
+        "source_field": "Rptdt"
+      },
+      {
+        "source_table": "AF_TARGETVALUE.csv",
+        "source_field": "ReportDate"
+      }
+    ],
+    "forecast_end_date": [
+      {
+        "source_table": "AF_Forecast.csv",
+        "source_field": "Fenddt"
+      },
+      {
+        "source_table": "AF_Bench.csv",
+        "source_field": "Fenddt"
+      }
+    ],
+    "report_id": [
+      {
+        "source_table": "AF_Forecast.csv",
+        "source_field": "ReportID"
+      },
+      {
+        "source_table": "AF_Bench.csv",
+        "source_field": "ReportID"
+      },
+      {
+        "source_table": "AF_TARGETVALUE.csv",
+        "source_field": "ReportID"
+      }
+    ],
+    "analyst_id": [
+      {
+        "source_table": "AF_Forecast.csv",
+        "source_field": "AnanmID"
+      },
+      {
+        "source_table": "AF_Bench.csv",
+        "source_field": "AnanmID"
+      }
+    ],
+    "institution_id": [
+      {
+        "source_table": "AF_Forecast.csv",
+        "source_field": "InstitutionID"
+      },
+      {
+        "source_table": "AF_Bench.csv",
+        "source_field": "InstitutionID"
+      }
+    ],
+    "forecast_eps": [
+      {
+        "source_table": "AF_Forecast.csv",
+        "source_field": "Feps"
+      }
+    ],
+    "forecast_pe": [
+      {
+        "source_table": "AF_Forecast.csv",
+        "source_field": "Fpe"
+      }
+    ],
+    "forecast_revenue": [
+      {
+        "source_table": "AF_Forecast.csv",
+        "source_field": "Fturnover"
+      }
+    ],
+    "forecast_roe": [
+      {
+        "source_table": "AF_Forecast.csv",
+        "source_field": "FROE"
+      }
+    ],
+    "forecast_parent_net_profit": [
+      {
+        "source_table": "AF_Forecast.csv",
+        "source_field": "ProfitParent"
+      }
+    ],
+    "standard_rating": [
+      {
+        "source_table": "AF_Bench.csv",
+        "source_field": "Stdrank"
+      }
+    ],
+    "rating_change": [
+      {
+        "source_table": "AF_Bench.csv",
+        "source_field": "Rankchg"
+      }
+    ],
+    "target_price_term": [
+      {
+        "source_table": "AF_TARGETVALUE.csv",
+        "source_field": "PriceTerm"
+      }
+    ],
+    "target_price_max": [
+      {
+        "source_table": "AF_TARGETVALUE.csv",
+        "source_field": "ObjectPriceMax"
+      }
+    ],
+    "target_price_min": [
+      {
+        "source_table": "AF_TARGETVALUE.csv",
+        "source_field": "ObjectPriceMin"
+      }
+    ],
+    "performance_forecast_revision_no": [
+      {
+        "source_table": "FIN_F_ForecFin.csv",
+        "source_field": "NumForecFinReport"
+      }
+    ],
+    "performance_forecast_type": [
+      {
+        "source_table": "FIN_F_ForecFin.csv",
+        "source_field": "ForecFinReportType"
+      }
+    ],
+    "forecast_parent_profit_growth_low": [
+      {
+        "source_table": "FIN_F_ForecFin.csv",
+        "source_field": "RatNetProfPareComp_Low"
+      }
+    ],
+    "forecast_parent_profit_growth_high": [
+      {
+        "source_table": "FIN_F_ForecFin.csv",
+        "source_field": "RatNetProfPareComp_Hig"
+      }
+    ],
+    "performance_forecast_eps_low": [
+      {
+        "source_table": "FIN_F_ForecFin.csv",
+        "source_field": "EPS_Low"
+      }
+    ],
+    "performance_forecast_eps_high": [
+      {
+        "source_table": "FIN_F_ForecFin.csv",
+        "source_field": "EPS_Hig"
+      }
+    ],
+    "performance_forecast_audit_status": [
+      {
+        "source_table": "FIN_F_ForecFin.csv",
+        "source_field": "PriAudSitu"
+      }
+    ],
+    "quick_report_revision_no": [
+      {
+        "source_table": "FIN_F_QuiTraFin.csv",
+        "source_field": "NumQuiTraFinReport"
+      }
+    ],
+    "quick_report_revenue": [
+      {
+        "source_table": "FIN_F_QuiTraFin.csv",
+        "source_field": "TotOpeReve"
+      }
+    ],
+    "quick_report_eps": [
+      {
+        "source_table": "FIN_F_QuiTraFin.csv",
+        "source_field": "EPS"
+      }
+    ],
+    "dividend_financial_year": [
+      {
+        "source_table": "CD_Dividend.csv",
+        "source_field": "Finyear"
+      }
+    ],
+    "dividend_schedule_status": [
+      {
+        "source_table": "CD_Dividend.csv",
+        "source_field": "Schedu"
+      }
+    ],
+    "dividend_plan_revision_no": [
+      {
+        "source_table": "CD_Dividend.csv",
+        "source_field": "Rank"
+      }
+    ],
+    "dividend_implementation_announce_date": [
+      {
+        "source_table": "CD_Dividend.csv",
+        "source_field": "Ddadt"
+      }
+    ],
+    "dividend_per_share_pre_tax": [
+      {
+        "source_table": "CD_Dividend.csv",
+        "source_field": "Btperdiv"
+      }
+    ],
+    "dividend_record_date": [
+      {
+        "source_table": "CD_Dividend.csv",
+        "source_field": "Regdt"
+      }
+    ],
+    "dividend_ex_date": [
+      {
+        "source_table": "CD_Dividend.csv",
+        "source_field": "Exdistdt"
+      }
+    ],
+    "dividend_payment_date": [
+      {
+        "source_table": "CD_Dividend.csv",
+        "source_field": "Divdt"
+      }
+    ],
+    "distribution_type": [
+      {
+        "source_table": "TRD_Cptl.csv",
+        "source_field": "Disttyp"
+      }
+    ],
+    "distribution_ex_date": [
+      {
+        "source_table": "TRD_Cptl.csv",
+        "source_field": "Exdistdt"
+      }
+    ],
+    "distribution_payment_date": [
+      {
+        "source_table": "TRD_Cptl.csv",
+        "source_field": "Paydt"
+      }
+    ],
+    "distribution_amount_per_share": [
+      {
+        "source_table": "TRD_Cptl.csv",
+        "source_field": "Amount"
+      }
+    ],
+    "rights_offering_price": [
+      {
+        "source_table": "TRD_Cptl.csv",
+        "source_field": "Roprc"
+      }
+    ],
+    "trade_flow_total_amount": [
+      {
+        "source_table": "LT_Dailyinfo.csv",
+        "source_field": "Tolstknva"
+      }
+    ],
+    "trade_count": [
+      {
+        "source_table": "LT_Dailyinfo.csv",
+        "source_field": "Toltrdtims"
+      }
+    ],
+    "aggressive_buy_amount": [
+      {
+        "source_table": "LT_Dailyinfo.csv",
+        "source_field": "Tolbuynva"
+      }
+    ],
+    "aggressive_buy_count": [
+      {
+        "source_table": "LT_Dailyinfo.csv",
+        "source_field": "Tolbuytims"
+      }
+    ],
+    "aggressive_sell_amount": [
+      {
+        "source_table": "LT_Dailyinfo.csv",
+        "source_field": "Tolsellnva"
+      }
+    ],
+    "aggressive_sell_count": [
+      {
+        "source_table": "LT_Dailyinfo.csv",
+        "source_field": "Tolselltims"
+      }
+    ],
+    "large_trade_amount_ratio": [
+      {
+        "source_table": "LT_Dailyinfo.csv",
+        "source_field": "Peraccnva"
+      }
+    ],
+    "large_trade_buy_amount_ratio": [
+      {
+        "source_table": "LT_Dailyinfo.csv",
+        "source_field": "PeraccBuynva"
+      }
+    ],
+    "large_trade_sell_amount_ratio": [
+      {
+        "source_table": "LT_Dailyinfo.csv",
+        "source_field": "PeraccSellnva"
+      }
+    ],
+    "suspension_type": [
+      {
+        "source_table": "TSR_Stkstat.csv",
+        "source_field": "Type"
+      }
+    ],
+    "suspension_start_date": [
+      {
+        "source_table": "TSR_Stkstat.csv",
+        "source_field": "Suspdate"
+      }
+    ],
+    "resume_date": [
+      {
+        "source_table": "TSR_Stkstat.csv",
+        "source_field": "Resmdate"
+      }
+    ],
+    "suspension_duration_hours": [
+      {
+        "source_table": "TSR_Stkstat.csv",
+        "source_field": "Timeperd"
+      }
+    ],
+    "special_treatment_type": [
+      {
+        "source_table": "SPT_Trdchg.csv",
+        "source_field": "Chgtype"
+      }
+    ],
+    "special_treatment_execute_date": [
+      {
+        "source_table": "SPT_Trdchg.csv",
+        "source_field": "Execudt"
+      }
+    ],
+    "special_treatment_reason_code": [
+      {
+        "source_table": "SPT_Trdchg.csv",
+        "source_field": "Chgreas"
+      }
+    ],
+    "current_trade_state": [
+      {
+        "source_table": "SPT_Company.csv",
+        "source_field": "Curtrd"
+      }
+    ],
+    "special_company_status": [
+      {
+        "source_table": "SPT_Company.csv",
+        "source_field": "Statco"
+      }
+    ]
+  },
+  "factors": {
+    "amihud_20": {
+      "direction": "lower_is_better",
+      "formula": "mean(abs(return) / (amount_cny + eps), 20)",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "amount_ratio_20_60": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "amount_ratio_5_20": {
+      "direction": "higher_is_better",
+      "formula": "mean(amount, 5) / mean(amount, 20) - 1",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "asset_growth_yoy": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "book_to_price": {
+      "direction": "higher_is_better",
+      "formula": "parent_equity / market_cap_cny",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "cash_to_profit_ttm": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "dividend_growth": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "dividend_yield_ttm": {
+      "direction": "higher_is_better",
+      "formula": "TRD_Cptl CA amount announced over 365d / current_close; CD_Dividend only when no TRD_Cptl cash history",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "downside_volatility_20": {
+      "direction": "lower_is_better",
+      "formula": "std(negative daily_total_return, 20) * sqrt(252)",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "downside_volatility_60": {
+      "direction": "lower_is_better",
+      "formula": "std(negative daily_total_return, 60) * sqrt(252)",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "earnings_stability_8q": {
+      "direction": "higher_is_better",
+      "formula": "-std(last 8 available parent-profit YoY observations)",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "earnings_yield_ttm": {
+      "direction": "higher_is_better",
+      "formula": "eps_ttm_report_capital * paid_in_capital / market_cap_cny",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "eps_growth_qoq": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "eps_revision_20d": {
+      "direction": "higher_is_better",
+      "formula": "symmetric change in same-target EPS consensus versus 20 calendar days ago",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "eps_revision_40d": {
+      "direction": "higher_is_better",
+      "formula": "symmetric change in same-target EPS consensus versus 40 calendar days ago",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "eps_revision_90d": {
+      "direction": "higher_is_better",
+      "formula": "symmetric change in same-target EPS consensus versus 90d ago",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "eps_revision_decay_20d": {
+      "direction": "higher_is_better",
+      "formula": "20d half-life weighted same-target EPS consensus change over 20d",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "eps_revision_decay_40d": {
+      "direction": "higher_is_better",
+      "formula": "40d half-life weighted same-target EPS consensus change over 40d",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "equity_ratio": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "excess_momentum_120_skip5": {
+      "direction": "higher_is_better",
+      "formula": "stock momentum_120_skip5 - benchmark momentum_120_skip5",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "excess_momentum_20": {
+      "direction": "higher_is_better",
+      "formula": "stock momentum_20 - benchmark momentum_20",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "excess_momentum_60_skip5": {
+      "direction": "higher_is_better",
+      "formula": "stock momentum_60_skip5 - benchmark momentum_60_skip5",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "forward_earnings_yield": {
+      "direction": "higher_is_better",
+      "formula": "analyst_consensus_eps / current_close",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "gross_margin_ttm": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "idio_volatility_120": {
+      "direction": "lower_is_better",
+      "formula": "std(stock_return - beta * benchmark_return) * sqrt(252)",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "large_trade_net_buy_20": {
+      "direction": "higher_is_better",
+      "formula": "mean(large active-buy ratio - large active-sell ratio)",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "leverage_quality": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "limit_down_risk_60": {
+      "direction": "lower_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "liquidity_20": {
+      "direction": "higher_is_better",
+      "formula": "log1p(mean(amount_cny, 20))",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "max_drawdown_120": {
+      "direction": "lower_is_better",
+      "formula": "maximum drawdown of 120-day total-return NAV",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "momentum_10": {
+      "direction": "higher_is_better",
+      "formula": "adjusted_close[t] / adjusted_close[t-10] - 1",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "momentum_120_skip5": {
+      "direction": "higher_is_better",
+      "formula": "adjusted_close[t-5] / adjusted_close[t-120] - 1",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "momentum_5": {
+      "direction": "higher_is_better",
+      "formula": "adjusted_close[t] / adjusted_close[t-5] - 1",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "momentum_60_skip5": {
+      "direction": "higher_is_better",
+      "formula": "adjusted_close[t-5] / adjusted_close[t-60] - 1",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "momentum_acceleration_5_20": {
+      "direction": "higher_is_better",
+      "formula": "momentum_5 - momentum_20",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "net_profit_growth_yoy": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "ocf_to_total_liability": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "operating_margin_ttm": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "order_imbalance_10": {
+      "direction": "higher_is_better",
+      "formula": "10d sum(active buy - active sell) / sum(active buy + active sell)",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "order_imbalance_20": {
+      "direction": "higher_is_better",
+      "formula": "sum(active buy - active sell) / sum(active buy + active sell)",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "order_imbalance_5": {
+      "direction": "higher_is_better",
+      "formula": "5d sum(active buy - active sell) / sum(active buy + active sell)",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "order_imbalance_decay_5d": {
+      "direction": "higher_is_better",
+      "formula": "EWM daily order imbalance over 20d with 5d half-life",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "payout_ratio": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "performance_forecast_event": {
+      "direction": "higher_is_better",
+      "formula": "0.7 * event-type score + 0.3 * tanh(growth midpoint), time-decayed",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "price_breakout_20": {
+      "direction": "higher_is_better",
+      "formula": "adjusted_close[t] / max(adjusted_close[t-20:t-1]) - 1",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "price_position_120": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "price_volume_corr_20": {
+      "direction": "higher_is_better",
+      "formula": "corr(daily_total_return, change(log1p(amount))), 20 days",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "profit_revision_20d": {
+      "direction": "higher_is_better",
+      "formula": "symmetric change in same-target parent-profit consensus versus 20 calendar days ago",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "profit_revision_40d": {
+      "direction": "higher_is_better",
+      "formula": "symmetric change in same-target parent-profit consensus versus 40 calendar days ago",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "profit_revision_90d": {
+      "direction": "higher_is_better",
+      "formula": "symmetric change in same-target parent-profit consensus versus 90d ago",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "profit_revision_decay_20d": {
+      "direction": "higher_is_better",
+      "formula": "20d half-life weighted parent-profit consensus change over 20d",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "profit_revision_decay_40d": {
+      "direction": "higher_is_better",
+      "formula": "40d half-life weighted parent-profit consensus change over 40d",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "quick_report_revision": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "rating_change_90d": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "rating_score_180d": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "report_attention_change_20d": {
+      "direction": "higher_is_better",
+      "formula": "unique report count in last 20d versus previous 20d",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "report_attention_change_40d": {
+      "direction": "higher_is_better",
+      "formula": "unique report count in last 40d versus previous 40d",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "report_attention_change_90d": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "report_attention_decay_20d": {
+      "direction": "higher_is_better",
+      "formula": "sum of unique-report recency weights with 20d half-life",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "report_attention_decay_40d": {
+      "direction": "higher_is_better",
+      "formula": "sum of unique-report recency weights with 40d half-life",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "residual_momentum_120": {
+      "direction": "higher_is_better",
+      "formula": "sum(stock_return - beta_120 * benchmark_return, t-120:t-5)",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "residual_momentum_20": {
+      "direction": "higher_is_better",
+      "formula": "sum(stock_return - beta_60 * benchmark_return, last 20 days)",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "revenue_growth_yoy": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "revenue_revision_90d": {
+      "direction": "higher_is_better",
+      "formula": "symmetric change in same-target revenue consensus versus 90d ago",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "reversal_5": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "roa": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "roe_average_equity": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "roe_stability_8q": {
+      "direction": "higher_is_better",
+      "formula": "-std(last 8 announced-quarter ROE observations)",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "roic": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "sales_to_price_ttm": {
+      "direction": "higher_is_better",
+      "formula": "total_revenue_per_share_ttm * paid_in_capital / market_cap_cny",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "sector_excess_amount_ratio_5_20": {
+      "direction": "higher_is_better",
+      "formula": "stock amount_ratio_5_20 - sector median amount_ratio_5_20",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "sector_excess_mom_20": {
+      "direction": "higher_is_better",
+      "formula": "stock momentum_20 - sector equal-weight momentum_20",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "special_treatment_risk": {
+      "direction": "lower_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "suspension_risk_180": {
+      "direction": "lower_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "target_price_upside_180d": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "target_price_upside_decay_20d": {
+      "direction": "higher_is_better",
+      "formula": "20d half-life weighted target-price midpoint / close - 1",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "target_price_upside_decay_40d": {
+      "direction": "higher_is_better",
+      "formula": "40d half-life weighted target-price midpoint / close - 1",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "trend_20_60": {
+      "direction": "higher_is_better",
+      "formula": "direct canonical field or documented component",
+      "effective_date_rule": "source availability mapped conservatively to next trading day"
+    },
+    "turnover_change_5_20": {
+      "direction": "higher_is_better",
+      "formula": "mean(turnover, 5) / mean(turnover, 20) - 1",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "volatility_20": {
+      "direction": "lower_is_better",
+      "formula": "std(daily_total_return, 20) * sqrt(252)",
+      "effective_date_rule": "daily observation date <= formation_date"
+    },
+    "volatility_60": {
+      "direction": "lower_is_better",
+      "formula": "std(daily_total_return, 60) * sqrt(252)",
+      "effective_date_rule": "daily observation date <= formation_date"
+    }
+  },
+  "excluded_leakage_fields": [
+    "AF_Bench.ForecastAccuracy",
+    "AF_Bench.ForecastOptimism",
+    "AF_ANAFOREFEATURE.RelativeAccuracy",
+    "AF_ANAFOREFEATURE.RelativeOptimism"
+  ]
+}

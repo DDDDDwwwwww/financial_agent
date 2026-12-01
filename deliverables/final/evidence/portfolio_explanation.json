@@ -1,0 +1,71 @@
+{
+  "selection_score": "alpha_score_20d",
+  "weight_method": "risk_adjusted",
+  "profile": "balanced",
+  "constraints": {
+    "top_n": 4,
+    "max_weight": 0.12,
+    "max_sector_weight": 0.24,
+    "requested_gross_exposure": 1.0,
+    "effective_gross_exposure": 1.0,
+    "max_sector_names": 2,
+    "min_alpha_confidence": 0.65,
+    "risk_control_floor": -0.55
+  },
+  "market_regime": "risk_on",
+  "invested_weight": 0.36,
+  "cash_weight": 0.64,
+  "sector_weights": {
+    "新能源/电力": 0.12,
+    "科技/AI/半导体": 0.24
+  },
+  "selected": [
+    {
+      "code": "603986",
+      "name": "兆易创新",
+      "sector": "科技/AI/半导体",
+      "weight": 0.12,
+      "alpha_score_20d": 0.5771933283201023,
+      "risk_control_score": -0.1018994791666667,
+      "risk_quality_score": 0.32857142857142857,
+      "portfolio_score": 0.8972844745802548,
+      "alpha_confidence_score": 0.9599752058908109,
+      "volatility_60": 0.8111558013879516,
+      "downside_volatility_60": 0.3519486837962035,
+      "max_drawdown_120": 0.26439640051633073,
+      "idio_volatility_120": 0.6123647663528139
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "sector": "科技/AI/半导体",
+      "weight": 0.12,
+      "alpha_score_20d": 0.5559555050890896,
+      "risk_control_score": 0.3730916666666666,
+      "risk_quality_score": 0.5806122448979592,
+      "portfolio_score": 0.9184300904151486,
+      "alpha_confidence_score": 0.9532956858539909,
+      "volatility_60": 0.6210918710777014,
+      "downside_volatility_60": 0.2926966456651835,
+      "max_drawdown_120": 0.18953769592016334,
+      "idio_volatility_120": 0.4986498054121927
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "sector": "新能源/电力",
+      "weight": 0.12,
+      "alpha_score_20d": 0.5069090585986242,
+      "risk_control_score": 0.30367399267399264,
+      "risk_quality_score": 0.6877551020408162,
+      "portfolio_score": 0.9176574189550446,
+      "alpha_confidence_score": 0.9429442974682407,
+      "volatility_60": 0.40451654405030213,
+      "downside_volatility_60": 0.20802361593963317,
+      "max_drawdown_120": 0.17173725237304938,
+      "idio_volatility_120": 0.31135694636424743
+    }
+  ],
+  "selection_reason": "Rank alpha_score_20d with factor confidence and risk controls; penalize downside volatility, trailing drawdown and idiosyncratic risk; then apply sector-name, position, sector-weight and regime-aware exposure limits.",
+  "risk_note": "Fixed formation-date weights; no look-ahead or in-window rebalance. Cash is retained when the factor market regime reduces the risk budget."
+}
